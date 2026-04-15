@@ -1,86 +1,12 @@
 <!DOCTYPE html>
-<html lang="uz">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blockchain JS - 5-Topshiriq</title>
-    <!-- Kriptografiya va Hesh-Funksiyalar (SHA-256) ishlatish uchun CryptoJS CDN -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #0f172a;
-            color: #f8fafc;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            margin: 0;
-            padding: 2rem;
-            text-align: center;
-        }
-        .container {
-            background: rgba(30, 41, 59, 0.8);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            padding: 3rem;
-            border-radius: 20px;
-            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
-            max-width: 600px;
-        }
-        h1 {
-            background: linear-gradient(to right, #6EE7B7, #3B82F6);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            margin-bottom: 10px;
-        }
-        p {
-            color: #94A3B8;
-            margin-bottom: 30px;
-            line-height: 1.6;
-        }
-        button {
-            background-color: #3b82f6;
-            color: white;
-            border: none;
-            padding: 12px 24px;
-            font-size: 16px;
-            font-weight: 600;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: all 0.3s;
-        }
-        button:hover {
-            background-color: #2563eb;
-            transform: translateY(-2px);
-            box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.4);
-        }
-    </style>
-</head>
-<body>
-    <div class="container">
-        <h1>Noldan Blokcheyn Zanjiri</h1>
-        <p>
-            Block klassi, Gensis bloki, SHA-256 va Proof-of-Work funksiyalari aynan 
-            <b><code>blockchain.js</code></b> faylida yozildi.
-        </p>
-        <p style="color: #cbd5e1; font-size: 0.9em;">
-            💡 <strong>Qanday qilib natijani ko'raman?</strong> Poylangan kodning nima natija qaytarayotganini ko'rish uchun <b>"Testni Ishga Tushirish"</b> tugmasini bosing yoki brauzeringizda (F12 tugmasi orqali) <b>Console</b> panelini oching!
-        </p>
-
-        <button onclick="executeAndShow()">Testni Ishga Tushirish va Konsolga Chiqarish</button>
-    </div>
-
-    <!-- Yozilgan Blokcheyn kodim -->
-    <script src="blockchain.js"></script>
-
-    <script>
-        function executeAndShow() {
-            alert("Kuzatish uchun Brauzerdagi 'Console' menyusi (F12) ni oching!");
-            console.clear();
-            const result = runBlockchainDemo(); // blockchain.js dagi funksiya chaqirilmoqda
-        }
-    </script>
-</body>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web3 Medical DApp</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
